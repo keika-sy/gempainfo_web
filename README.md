@@ -134,26 +134,6 @@ sequenceDiagram
     Note over B: setInterval 5min
 ```
 
----
-
-## 📸 Screenshots
-
-<div align="center">
-
-| Desktop Hero | Desktop Grid | Mobile View |
-|:----------:|:------------:|:-----------:|
-| <img src="https://via.placeholder.com/280x400/0d1117/00C9FF?text=Desktop+Hero" width="280" /> | <img src="https://via.placeholder.com/280x400/0d1117/92FE9D?text=Card+Grid" width="280" /> | <img src="https://via.placeholder.com/280x400/0d1117/FFD93D?text=Mobile+View" width="280" /> |
-
-| Mobile Cards | Dark Table | Bokeh BG |
-|:------------:|:----------:|:--------:|
-| <img src="https://via.placeholder.com/280x400/0d1117/25D366?text=Mobile+Cards" width="280" /> | <img src="https://via.placeholder.com/280x400/0d1117/FF6B6B?text=Data+Table" width="280" /> | <img src="https://via.placeholder.com/280x400/0d1117/9B59B6?text=Bokeh+Effect" width="280" /> |
-
-</div>
-
-> 💡 Ganti placeholder images dengan screenshot asli dari web app. Upload ke folder `docs/screenshots/`.
-
----
-
 ## 🔧 Customization
 
 ### Warna
